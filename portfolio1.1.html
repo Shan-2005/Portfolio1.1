@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Shan Neeraj, a 3rd-year CS student specializing in AI, robotics, and embedded systems.">
+    <meta name="keywords" content="Shan Neeraj, portfolio, AI, robotics, embedded systems, computer science, SRMIST">
+    <meta name="author" content="Shan Neeraj">
+    <title>Shan Neeraj - AI & Robotics Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Add this CSS to make the Spline model a fixed background */
+        body {
+            margin: 0;
+            padding: 0;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        .spline-background {
+            position: fixed;
+            top: 0;
+            left: 30;
+            width: 150%;
+            height: 150%;
+            z-index: -1;
+        }
+        
+        .spline-background spline-viewer {
+            width: 100%;
+            height: 100%;
+        }
+        
+        /* Make sure content sections have proper z-index */
+        .section {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-text">INITIALIZING...</div>
+    </div>
+
+    <!-- Spline 3D Model as Fixed Background -->
+    <div class="spline-background" aria-hidden="true">
+        <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.48/build/spline-viewer.js"></script>
+        <spline-viewer url="https://prod.spline.design/EyRfm7WfXjYpLCde/scene.splinecode"></spline-viewer>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Quantum Grid -->
+    <div class="quantum-grid" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <ul>
+            <li><a href="#home" aria-current="page">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#experience">EXPERIENCE</a></li>
+            <li><a href="#achievements">ACHIEVEMENTS</a></li>
+            <li><a href="#courses">COURSES</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1 class="hero-title glitch">SHAN NEERAJ</h1>
+        <p class="hero-subtitle">COMPUTER SCIENCE STUDENT • AI ENTHUSIAST • BUILDING COOL STUFF</p>
+<div class="scroll-indicator">
+          
+↓ SCROLL TO EXPLORE ↓
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">ABOUT ME</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hey! I'm a 3rd-year CS student at SRMIST who gets excited about making hardware and software work together. Currently diving deep into AI, robotics, and anything that involves making machines smarter.</p>
+                    <p>I'm a big believer in learning by breaking things first, then figuring out how to fix them better. That's how I ended up building everything from smart helmets to communication systems that use light instead of radio waves.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3rd</span>
+                            <span class="stat-label">Year CS</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">SRMIST</span>
+                            <span class="stat-label">Student</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">PROJECTS</h2>
+            <div class="projects-grid">
+                <div class="project-card holo-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">🏍️</div>
+                            <h3>HaloHUD</h3>
+                            <p>Smart Helmet HUD System that shows navigation and caller info without taking your eyes off the road.</p>
+                            <div class="project-tech">Embedded Systems • HUD Technology</div>
+                        </div>
+                        <div class="project-card-back">
+                            <div class="project-details">
+                                <h4>🏆 1st Place - IIT (BHU) Technex</h4>
+                                <ul class="project-features">
+                                    <li>Real-time navigation display</li>
+                                    <li>Hands-free call notifications</li>
+                                    <li>Speed and GPS integration</li>
+                                    <li>Voice command interface</li>
+                                    <li>Emergency alert system</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Shan-2005" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">🤖</div>
+                            <h3>Rescue Twin</h3>
+                            <p>Digital Twin Rescue System with rover-drone combo and Unity dashboard for real-time operations.</p>
+                            <div class="project-tech">Unity • Blender • Robotics</div>
+                        </div>
+                        <div class="project-card-back">
+                            <div class="project-details">
+                                <h4>🚁 Advanced Rescue System</h4>
+                                <ul class="project-features">
+                                    <li>Drone-rover coordination</li>
+                                    <li>Real-time 3D visualization</li>
+                                    <li>Emergency response mapping</li>
+                                    <li>IoT sensor integration</li>
+                                    <li>Live mission control</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Shan-2005" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">💡</div>
+                            <h3>Audio-Light Communication</h3>
+                            <p>RF-Free communication system that sends audio through light waves. Revolutionary technology.</p>
+                            <div class="project-tech">Optical Engineering • Signal Processing</div>
+                        </div>
+                        <div class="project-card-back">
+                            <div class="project-details">
+                                <h4>🏆 1st Place - Techknow Competition</h4>
+                                <ul class="project-features">
+                                    <li>Light-based audio transmission</li>
+                                    <li>No RF interference</li>
+                                    <li>High-speed data transfer</li>
+                                    <li>Secure communication</li>
+                                    <li>Energy efficient design</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Shan-2005" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-card-inner">
+                        <div class="project-card-front">
+                            <div class="project-icon">⚔️</div>
+                            <h3>War Bot</h3>
+                            <p>Combat robot built for competitions with advanced controls and tactical systems.</p>
+                            <div class="project-tech">Robotics • Mechanical Design</div>
+                        </div>
+                        <div class="project-card-back">
+                            <div class="project-details">
+                                <h4>🥉 4th Place - Singapore International</h4>
+                                <ul class="project-features">
+                                    <li>Advanced combat mechanisms</li>
+                                    <li>Remote tactical control</li>
+                                    <li>Reinforced armor design</li>
+                                    <li>Precision weapon systems</li>
+                                    <li>Real-time battle analytics</li>
+                                </ul>
+                                <div class="project-links">
+                                    <a href="https://github.com/Shan-2005" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">EXPERIENCE</h2>
+            <div class="experience-content">
+                <div class="experience-card holo-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">🏭</div>
+                        <div class="experience-details">
+                            <h3>IT Administrator Intern</h3>
+                            <div class="company">Armoured Heavy Vehicle Factory (Avadi)</div>
+                            <div class="location">Chennai, India • Summer 2024</div>
+                        </div>
+                    </div>
+                    <div class="experience-description">
+                        <p>Gained hands-on experience in IT administration and embedded systems development in a defense manufacturing environment. Worked with Arduino and Raspberry Pi development, Linux-based system administration, and embedded systems integration following defense industry protocols and standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title">ACHIEVEMENTS</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Recognition for innovation, technical excellence, and competitive success across multiple technical domains.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Major Awards</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">First Places</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">International Events</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Technical Domains</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card holo-card">
+                    <div class="project-icon">🏆</div>
+                    <h3>1st Place - HaloHUD</h3>
+                    <p>Revolutionary smart helmet HUD system won first place at IIT (BHU) Technex, one of India's premier technical festivals.</p>
+                    <div class="project-tech">Innovation • 2024</div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-icon">🤖</div>
+                    <h3>4th Place - Roboroarz</h3>
+                    <p>Competed at international level robotics competition in Singapore with advanced combat robot design.</p>
+                    <div class="project-tech">Robotics • Singapore International • 2024</div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-icon">🎓</div>
+                    <h3>Certificate of Merit</h3>
+                    <p>Outstanding performance in comprehensive embedded systems and robotics certification program at IITB e-Yantra.</p>
+                    <div class="project-tech">Certification • 2024</div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-icon">🥈</div>
+                    <h3>2nd Place - RoboHockey</h3>
+                    <p>Advanced autonomous robot capable of strategic gameplay and precise ball control mechanisms at Mechectronix.</p>
+                    <div class="project-tech">Autonomous Systems • 2023</div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-icon">💡</div>
+                    <h3>1st Place - Audio Modulated Light</h3>
+                    <p>Groundbreaking RF-free communication system using light waves for audio transmission at Techknow Competition.</p>
+                    <div class="project-tech">Communication • 2023</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section">
+        <div class="container">
+            <h2 class="section-title">COURSES & LEARNING</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Continuous learning through specialized courses, certifications, and hands-on training programs.</p>
+                </div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card holo-card">
+                    <div class="project-icon">🔧</div>
+                    <h3>ELSI – Embedded Systems and Robotics</h3>
+                    <p>Comprehensive certification program covering advanced embedded systems design, robotics programming, and real-world project implementation.</p>
+                    <div class="project-tech">IITB e-Yantra Lab • 6 months • 2024</div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-icon">🔄</div>
+                    <h3>Digital Twin Technology</h3>
+                    <p>Advanced course on digital twin implementation, IoT integration, and real-time monitoring systems using cutting-edge simulation technologies.</p>
+                    <div class="project-tech">Eyantra + Praya Labs • 4 months • 2024</div>
+                </div>
+                <div class="project-card holo-card">
+                    <div class="project-icon">🤖</div>
+                    <h3>Virtual Internship in AI</h3>
+                    <p>Hands-on virtual internship focused on artificial intelligence applications, machine learning algorithms, and practical AI implementation.</p>
+                    <div class="project-tech">Languify • 3 months • 2023</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">TECHNICAL EXPERTISE</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Hardware & Embedded</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" style="--i: 1"><span>Arduino</span></div>
+                        <div class="skill-item" style="--i: 2"><span>Raspberry Pi</span></div>
+                        <div class="skill-item" style="--i: 3"><span>Embedded Systems</span></div>
+                        <div class="skill-item" style="--i: 4"><span>IoT Development</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Development Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" style="--i: 1"><span>Unity</span></div>
+                        <div class="skill-item" style="--i: 2"><span>Blender</span></div>
+                        <div class="skill-item" style="--i: 3"><span>Fusion 360</span></div>
+                        <div class="skill-item" style="--i: 4"><span>AutoCAD</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Operating Systems</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" style="--i: 1"><span>Linux Administration</span></div>
+                        <div class="skill-item" style="--i: 2"><span>Embedded Linux</span></div>
+                        <div class="skill-item" style="--i: 3"><span>Real-time Systems</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Robotics</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" style="--i: 1"><span>War Bot Fabrication</span></div>
+                        <div class="skill-item" style="--i: 2"><span>Robot Piloting</span></div>
+                        <div class="skill-item" style="--i: 3"><span>Combat Robotics</span></div>
+                        <div class="skill-item" style="--i: 4"><span>Control Systems</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" style="--i: 1"><span>Python</span></div>
+                        <div class="skill-item" style="--i: 2"><span>C/C++</span></div>
+                        <div class="skill-item" style="--i: 3"><span>HTML</span></div>
+                        <div class="skill-item" style="--i: 4"><span>CSS</span></div>
+                        <div class="skill-item" style="--i: 5"><span>MySQL</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" style="--i: 1"><span>Problem Solving</span></div>
+                        <div class="skill-item" style="--i: 2"><span>OOP</span></div>
+                        <div class="skill-item" style="--i: 3"><span>DSA</span></div>
+                        <div class="skill-item" style="--i: 4"><span>Machine Learning</span></div>
+                        <div class="skill-item" style="--i: 5"><span>Computer Vision</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">CONTACT</h2>
+            <div class="contact-content">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <div class="contact-label">Email</div>
+                                <div class="contact-value">sn0760@srmist.edu.in</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <div class="contact-label">Phone</div>
+                                <div class="contact-value">+91 6380515641</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🌍</div>
+                            <div class="contact-details">
+                                <div class="contact-label">Location</div>
+                                <div class="contact-value">Chennai, India</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">⏰</div>
+                            <div class="contact-details">
+                                <div class="contact-label">Response Time</div>
+                                <div class="contact-value" id="response-time">Updating...</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Send Message</h3>
+                        <form>
+                            <div class="form-group">
+                                <label class="form-label" for="name">Your Name</label>
+                                <input type="text" class="form-input" id="name" name="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address</label>
+                                <input type="email" class="form-input" id="email" name="email" placeholder="your.email@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="subject">Subject</label>
+                                <input type="text" class="form-input" id="subject" name="subject" placeholder="Project inquiry, collaboration, etc." required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="message">Message</label>
+                                <textarea class="form-textarea" id="message" name="message" placeholder="Tell me about your project or how I can help you..." required></textarea>
+                            </div>
+                            <button type="submit" class="form-button">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="social-section">
+                    <h3 class="social-title">Connect With Me</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/Shan-2005" class="social-link" target="_blank" rel="noopener noreferrer">
+                            <span class="social-icon">🐙</span>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shan-neeraj" class="social-link" target="_blank" rel="noopener noreferrer">
+                            <span class="social-icon">💼</span>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Button -->
+    <div class="fab" role="button" aria-label="Scroll to contact" tabindex="0">
+        <span>💬</span>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
